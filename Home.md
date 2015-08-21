@@ -1,5 +1,5 @@
 		
-
+<!DOCTYPE html public "i ♥ the web">
 
 	<head>
 		

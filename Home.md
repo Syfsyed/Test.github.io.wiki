@@ -1,6 +1,6 @@
 		
 <!DOCTYPE html public "i ♥ the web">
-
+<html>
 	<head>
 		
 		<title>الألوان-الحدود-الظلال-التدرجات اللونية</title>

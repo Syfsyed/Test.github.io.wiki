@@ -1,6 +1,7 @@
 		
-<!DOCTYPE html public "i ♥ the web">
-<html>
+		<!-- لم يذكر في المحاضرة_لتحديد اتجاة الكتابة -->
+<html dir="auto">
+
 	<head>
 		
 		<title>الألوان-الحدود-الظلال-التدرجات اللونية</title>
@@ -148,3 +149,4 @@
 		
 	</body>
 	
+</html>
